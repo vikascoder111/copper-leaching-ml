@@ -1,0 +1,25 @@
+
+=============================================
+Model                                 MAE
+=============================================
+Linear Regression                  8.1273
+Decision Tree Regressor            7.9018
+Random Forest Regressor            6.2360  best
+Support Vector Regressor          13.5422
+=============================================
+
+Test set size : 11 samples
+Train set size: 43 samples
+
+=============================================
+OPTIMAL CONDITIONS (MAX EXTRACTION)
+=============================================
+Temperature        : 30 C
+H2SO4              : 3 mol/L
+H2O2               : 2 mL/L
+Solid-liquid ratio : 0.05 g/mL
+Particle size      : 100 mesh
+Stirring speed     : 400 rpm
+
+Predicted Extraction: 95.73 %
+=============================================
